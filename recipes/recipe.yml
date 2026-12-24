@@ -110,8 +110,8 @@ modules:
         - open-orpheus        # 归luorain/open-orpheus
         # - typora              # 归kammer/omadora
         - clash-verge-rev     # 归oak443/clash-verge-rev
-        - firefox
-        - firefox-langpacks
+        # - firefox
+        # - firefox-langpacks
         - chromium
         - dgop
         - meld
